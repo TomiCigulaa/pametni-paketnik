@@ -136,3 +136,10 @@ dist
 .pnp.*
 
 gradle.properties
+
+# UEA generated local routing data and build products
+UEA/local/
+UEA/dist/
+**/build/
+**/.gradle/
+__pycache__/

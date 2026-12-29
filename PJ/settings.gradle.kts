@@ -21,4 +21,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "Pametni paketnik"
 include(":app")
- 
+
+include(":tsp-core", ":tsp-tools")
