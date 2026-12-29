@@ -8,6 +8,8 @@ router.post('/register', auth, upload.single('image'), faceController.registerFa
 router.get('/status', auth, faceController.getFaceStatus);
 router.delete('/delete', auth, faceController.deleteFace);
 
+router.post('/login', upload.single('image'), faceController.verifyFace);
+
 router.post('/verify', upload.single('image'), faceController.verifyFace);
 
 module.exports = router;

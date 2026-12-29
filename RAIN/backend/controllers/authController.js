@@ -99,7 +99,7 @@ const authController = {
             const clientType = req.headers['x-client-type'] || 'web';
 
             console.log('Client type:', clientType);
-            console.log('User:', user);
+
 
             if (clientType !== 'app') {
                 if (!user.faceRegistered) {
@@ -188,7 +188,7 @@ const authController = {
 
             res.json({
                 success: true,
-                user
+                user: { ...user.toObject(), id: String(user._id) }
             });
         } catch (error) {
             res.status(500).json({

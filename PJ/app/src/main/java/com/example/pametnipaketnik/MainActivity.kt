@@ -110,7 +110,6 @@ class MainActivity : AppCompatActivity() {
         val faceRegistered = sharedPreferences.getBoolean("FACE_REGISTERED", false)
         val faceVerified = sharedPreferences.getBoolean("FACE_VERIFIED", false)
         val email = sharedPreferences.getString("USER_EMAIL", "unknown")
-        Log.d(TAG, "checkAuthAndRedirect: faceRegistered=$faceRegistered, faceVerified=$faceVerified, email=$email, token=$token")
         when {
             token.isNullOrEmpty() -> navigateToLogin()
             !faceRegistered -> navigateToFaceRegistration()

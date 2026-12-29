@@ -33,7 +33,9 @@ data class FaceVerificationResponse(
     val verified: Boolean,
     val message: String,
     val similarity_score: Double,
-    val threshold: Double
+    val threshold: Double,
+    val token: String? = null,
+    val user: UserResponse? = null
 )
 
 data class NotificationResponse(
@@ -44,6 +46,13 @@ data class NotificationResponse(
 )
 
 interface ApiService {
+    @Multipart
+    @POST("face/login")
+    suspend fun loginWithFace(
+        @Part("username") username: RequestBody,
+        @Part image: MultipartBody.Part
+    ): Response<FaceVerificationResponse>
+
     @POST("auth/login")
     suspend fun loginUser(
         @Body loginRequest: LoginRequest,

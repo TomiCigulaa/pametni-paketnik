@@ -112,7 +112,22 @@ class FaceVerificationActivity : AppCompatActivity() {
                     binding.buttonVerify.visibility = View.VISIBLE
                     binding.buttonCapture.visibility = View.VISIBLE
                     binding.buttonPickImage.visibility = View.VISIBLE
-                    if (result.response.verified) {
+                    if (result.response.success && result.response.verified) {
+                        val prefs = getSharedPreferences("PAMETNI_PAKETNIK_PREFS", Context.MODE_PRIVATE)
+                        if (intent.hasExtra("FACE_LOGIN_USERNAME")) {
+                            val token = result.response.token
+                            val user = result.response.user
+                            if (token.isNullOrBlank() || user == null) {
+                                Toast.makeText(this, "Prijava ni uspela. Poskusite ponovno.", Toast.LENGTH_LONG).show()
+                                return@observe
+                            }
+                            com.example.pametnipaketnik.data.TokenManager.saveToken(this, token)
+                            prefs.edit().putString("USER_ID", user.id)
+                                .putString("USER_USERNAME", user.username).putString("USER_EMAIL", user.email)
+                                .putString("USER_NAME", user.name).putString("USER_LASTNAME", user.lastName)
+                                .putBoolean("USER_IS_ADMIN", user.isAdmin).apply()
+                        }
+                        prefs.edit().putBoolean("FACE_REGISTERED", true).putBoolean("FACE_VERIFIED", true).apply()
                         Toast.makeText(this, "Face verification successful", Toast.LENGTH_LONG).show()
                         navigateToMainActivity()
                     } else {
@@ -126,7 +141,15 @@ class FaceVerificationActivity : AppCompatActivity() {
                     binding.buttonCapture.visibility = View.VISIBLE
                     binding.buttonPickImage.visibility = View.VISIBLE
                     binding.buttonVerify.isEnabled = true
-                    Toast.makeText(this, "Error: ${result.message}", Toast.LENGTH_LONG).show()
+                    if (intent.hasExtra("FACE_LOGIN_USERNAME")) {
+                        androidx.appcompat.app.AlertDialog.Builder(this)
+                            .setTitle("Prijava z obrazom ni uspela")
+                            .setMessage(result.message)
+                            .setPositiveButton("Prijava z geslom") { _, _ -> navigateToLoginActivity() }
+                            .setNegativeButton("Poskusi znova", null).show()
+                    } else {
+                        Toast.makeText(this, "Error: ${result.message}", Toast.LENGTH_LONG).show()
+                    }
                 }
             }
         }
@@ -180,10 +203,13 @@ class FaceVerificationActivity : AppCompatActivity() {
 
             android.util.Log.e("FaceVerificationActivity", "userid is: " + userId)
 
-            if (token != null && !userId.isNullOrEmpty()) {
+            val username = intent.getStringExtra("FACE_LOGIN_USERNAME")
+            if (!username.isNullOrBlank()) {
+                viewModel.verifyFace("", username.toRequestBody("text/plain".toMediaTypeOrNull()), imagePart, true)
+            } else if (token != null && !userId.isNullOrEmpty()) {
                 val userIdBody = userId.toRequestBody("text/plain".toMediaTypeOrNull())
 
-                viewModel.verifyFace(token, userIdBody, imagePart)
+                viewModel.verifyFace("Bearer " + token.removePrefix("Bearer "), userIdBody, imagePart)
             } else {
                 Toast.makeText(this, "Authentication error. Please log in again.", Toast.LENGTH_LONG).show()
                 navigateToLoginActivity()
@@ -195,6 +221,7 @@ class FaceVerificationActivity : AppCompatActivity() {
     }
     private fun navigateToMainActivity() {
         val intent = Intent(this, MainActivity::class.java)
+        intent.flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
         startActivity(intent)
         finish()
     }

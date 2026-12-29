@@ -22,12 +22,13 @@ class FaceVerificationViewModel : ViewModel() {
     private val _verificationResult = MutableLiveData<FaceVerificationResult>()
     val verificationResult: LiveData<FaceVerificationResult> = _verificationResult
 
-    fun verifyFace(token: String, userId: RequestBody, imagePart: MultipartBody.Part) {
+    fun verifyFace(token: String, userId: RequestBody, imagePart: MultipartBody.Part, passwordless: Boolean = false) {
         _verificationResult.value = FaceVerificationResult.Loading
 
         viewModelScope.launch {
             try {
-                val response = RetrofitInstance.api.verifyFace(token, userId, imagePart)
+                val response = if (passwordless) RetrofitInstance.api.loginWithFace(userId, imagePart)
+                    else RetrofitInstance.api.verifyFace(token, userId, imagePart)
                 if (response.isSuccessful && response.body() != null) {
                     _verificationResult.value = FaceVerificationResult.Success(response.body()!!)
                 } else {

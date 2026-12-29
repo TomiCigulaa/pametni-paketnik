@@ -1,5 +1,6 @@
 const axios = require('axios');
 const User = require('../models/User');
+const jwt = require('jsonwebtoken');
 
 const FACE_API_URL = process.env.FACE_API_URL || 'http://localhost:5000';
 
@@ -98,7 +99,19 @@ const faceController = {
         try {
             console.log('Face verification request received');
 
-            const { user_id } = req.body;
+            const passwordless = req.path === '/login';
+            const { username } = req.body;
+            let { user_id } = req.body;
+            if (passwordless) {
+                if (typeof username !== 'string' || !username.trim()) {
+                    return res.status(400).json({ success: false, message: 'Vnesite uporabniško ime.' });
+                }
+                const account = await User.findOne({ username: username.trim() });
+                if (!account || !account.faceRegistered) {
+                    return res.status(403).json({ success: false, message: 'Prijava z obrazom ni na voljo. Prijavite se z geslom in registrirajte obraz.' });
+                }
+                user_id = String(account._id);
+            }
 
             if (!user_id) {
                 return res.status(400).json({
@@ -149,14 +162,21 @@ const faceController = {
             if (response.data.success) {
                 const { verified, similarity_score, threshold } = response.data;
 
-                if (verified) {
+                if (verified === true) {
                     await User.findByIdAndUpdate(user_id, {
                         lastFaceVerification: new Date()
                     });
 
                     console.log(`Face verification successful for user ${user_id} (score: ${similarity_score})`);
 
+                    const session = passwordless ? {
+                        token: `Bearer ${jwt.sign({ id: String(user._id), username: user.username, isAdmin: user.isAdmin }, process.env.JWT_SECRET, { expiresIn: '24h' })}`,
+                        user: { id: String(user._id), username: user.username, email: user.email,
+                            name: user.name, lastName: user.lastName, isAdmin: user.isAdmin,
+                            faceRegistered: true, lastFaceVerification: new Date().toISOString() }
+                    } : {};
                     return res.json({
+                        ...session,
                         success: true,
                         verified: true,
                         message: 'Verifikacija obraza uspešna',

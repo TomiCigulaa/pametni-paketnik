@@ -5,11 +5,11 @@ services:
     container_name: pametni_paketnik_db
     restart: always
     environment:
-      MONGO_INITDB_ROOT_USERNAME: ${MONGO_ROOT_USER:-admin}
-      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_ROOT_PASSWORD:-admin123}
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_ROOT_USER:?Nastavi MONGO_ROOT_USER v backend/.env}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_ROOT_PASSWORD:?Nastavi MONGO_ROOT_PASSWORD v backend/.env}
       MONGO_INITDB_DATABASE: ${MONGO_INIT_DB:-pametni_paketnik_db}
     ports:
-      - "27018:27017"
+      - "127.0.0.1:${DB_MONGO_PORT:-27018}:27017"
     volumes:
       - mongo_data:/data/db
     networks:
@@ -24,13 +24,13 @@ services:
     container_name: pametni_paketnik_backend
     restart: always
     environment:
-      MONGO_ROOT_USER: ${MONGO_ROOT_USER:-admin}
-      MONGO_ROOT_PASSWORD: ${MONGO_ROOT_PASSWORD:-admin123}
+      MONGO_ROOT_USER: ${MONGO_ROOT_USER:?Nastavi MONGO_ROOT_USER v backend/.env}
+      MONGO_ROOT_PASSWORD: ${MONGO_ROOT_PASSWORD:?Nastavi MONGO_ROOT_PASSWORD v backend/.env}
       MONGO_INIT_DB: ${MONGO_INIT_DB:-pametni_paketnik_db}
       DB_MONGO_HOST: mongo_db
       DB_MONGO_PORT: 27017
       PORT: 3000
-      JWT_SECRET: ${JWT_SECRET:-pametni_paketnik_secure_jwt_key}
+      JWT_SECRET: ${JWT_SECRET:?Nastavi JWT_SECRET v backend/.env}
       FACE_API_URL: http://face_recognition:5000
     ports:
       - "3000:3000"

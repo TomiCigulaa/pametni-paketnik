@@ -6,8 +6,7 @@ RUN apt-get update && apt-get install -y \
     libxext6 \
     libxrender-dev \
     libgomp1 \
-    libglib2.0-0 \
-    libgl1-mesa-glx \
+    libgl1 \
     libhdf5-dev \
     pkg-config \
     curl \
@@ -17,6 +16,11 @@ WORKDIR /app
 
 COPY requirements.txt requirements.txt
 RUN pip install --no-cache-dir -r requirements.txt
+# keras-facenet requires the GUI distribution, albumentations the headless one.
+# Reinstall matching wheels so shared cv2 files come from the same release.
+RUN pip uninstall -y opencv-python opencv-python-headless \
+    && pip install --no-cache-dir opencv-python==4.11.0.86 opencv-python-headless==4.11.0.86
+RUN python -c "import cv2; detector = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_default.xml'); assert not detector.empty(), 'Haar cascade failed to load'"
 
 COPY . .
 

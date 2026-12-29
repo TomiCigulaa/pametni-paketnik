@@ -1,48 +1,60 @@
-if [ ! -f ./backend/.env ]; then
-    echo "Warning: No .env file found"
-fi
+#!/usr/bin/env bash
+set -euo pipefail
 
-if [ ! -f ../ORV/model/face_embedding_model_dim128.keras ]; then
-    echo "Error: Face recognition model not found at ../ORV/model/face_embedding_model_dim128.keras"
-    echo "Please train the model first by running:"
-    echo "  cd ../ORV/src && python train_face_recognition_model.py"
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
+
+for file in backend/.env frontend/.env; do
+    if [[ ! -f "$file" ]]; then
+        echo "Manjka $file. Kopiraj $file.example v $file in uredi nastavitve." >&2
+        exit 1
+    fi
+done
+
+if [[ ! -f ../ORV/model/face_embedding_model_dim128.keras ]]; then
+    echo "Manjka model: ORV/model/face_embedding_model_dim128.keras" >&2
     exit 1
 fi
 
-echo "Building and starting containers..."
-docker-compose up -d --build
+command -v curl >/dev/null || { echo "Za preverjanje storitev namesti curl." >&2; exit 1; }
+if docker compose version >/dev/null 2>&1; then
+    compose=(docker compose)
+elif command -v docker-compose >/dev/null 2>&1; then
+    compose=(docker-compose)
+else
+    echo "Namesti Docker Compose." >&2
+    exit 1
+fi
+compose+=(--env-file backend/.env --env-file frontend/.env)
 
-echo "Waiting for services to start..."
-sleep 10
+"${compose[@]}" config --quiet
+if ! docker info >/dev/null 2>&1; then
+    echo "Docker ni dosegljiv. Zaženi Docker Desktop in počakaj, da je pripravljen." >&2
+    exit 1
+fi
 
-echo "Checking service health..."
+echo "Gradnja in zagon vsebnikov..."
+"${compose[@]}" up -d --build
 
-    if curl -s http://localhost:5000/health > /dev/null 2>&1; then
-        echo "Face Recognition API is ready"
-        break
-    fi
-    echo "  Waiting for Face Recognition API... ($timeout seconds remaining)"
-    sleep 2
-    timeout=$((timeout-2))
+wait_for_service() {
+    local name="$1" url="$2" service="$3"
+    local deadline=$((SECONDS + 120))
+    echo "Čakam na $name..."
+    while (( SECONDS < deadline )); do
+        if curl --fail --silent --output /dev/null --connect-timeout 2 --max-time 5 "$url"; then
+            echo "$name je dosegljiv."
+            return 0
+        fi
+        sleep 2
+    done
+    echo "$name se ni odzval v predvidenem času." >&2
+    echo "Preveri: docker compose --env-file backend/.env --env-file frontend/.env logs --tail=100 $service" >&2
+    return 1
+}
 
+wait_for_service "API za obraze" "http://localhost:5000/health" face_recognition
+wait_for_service "Backend API" "http://localhost:3000/" backend
+wait_for_service "Spletna aplikacija" "http://localhost:8080/" frontend
 
-echo "Waiting for Backend API..."
-timeout=60
-while [ $timeout -gt 0 ]; do
-    if curl -s http://localhost:3000/ > /dev/null 2>&1; then
-        echo "✓ Backend API is ready"
-        break
-    fi
-    echo "  Waiting for Backend API... ($timeout seconds remaining)"
-    sleep 2
-    timeout=$((timeout-2))
-done
-
-echo "-------------------------------------------------------"
-echo "Frontend: http://localhost:8080"
-echo "Backend API: http://localhost:3000"
-echo "Face Recognition API: http://localhost:5000"
-echo "MongoDB: localhost:27018"
-echo "-------------------------------------------------------"
-echo "To stop the application, run: docker-compose down"
-echo "-------------------------------------------------------"
+printf '\nSpletna aplikacija: http://localhost:8080\nBackend: http://localhost:3000\nAPI za obraze: http://localhost:5000\n'
+echo "MongoDB: $("${compose[@]}" port mongo_db 27017)"
+echo "Ustavitev (iz mape RAIN): docker compose --env-file backend/.env --env-file frontend/.env down"

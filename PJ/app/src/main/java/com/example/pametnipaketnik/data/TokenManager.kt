@@ -24,7 +24,7 @@ object TokenManager {
 
     fun clearToken(context: Context) {
         val editor = getPreferences(context).edit()
-        editor.remove(KEY_AUTH_TOKEN)
+        editor.clear()
         editor.apply()
     }
 }

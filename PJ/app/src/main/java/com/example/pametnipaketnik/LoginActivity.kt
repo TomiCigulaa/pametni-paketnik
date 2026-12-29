@@ -37,13 +37,24 @@ class LoginActivity : AppCompatActivity() {
         setContentView(binding.root)
 
         createNotificationChannel()
-        checkIfUserIsLoggedIn()
+
 
         binding.buttonLogin.setOnClickListener {
             binding.textViewError.visibility = View.GONE
             val username = binding.editTextUsername.text.toString().trim()
             val password = binding.editTextPassword.text.toString().trim()
             loginViewModel.loginUser(username, password)
+        }
+
+        binding.buttonFaceLogin.setOnClickListener {
+            val username = binding.editTextUsername.text.toString().trim()
+            if (username.isEmpty()) {
+                binding.editTextUsername.error = "Vnesite uporabniško ime"
+            } else {
+                TokenManager.clearToken(this)
+                startActivity(Intent(this, FaceVerificationActivity::class.java)
+                    .putExtra("FACE_LOGIN_USERNAME", username))
+            }
         }
 
         binding.textViewRegisterLink.setOnClickListener {
@@ -63,7 +74,7 @@ class LoginActivity : AppCompatActivity() {
     }
 
     private fun isUserLoggedIn(): Boolean {
-        return TokenManager.getToken(this) != null
+        return TokenManager.getToken(this) != null && getSharedPreferences("PAMETNI_PAKETNIK_PREFS", Context.MODE_PRIVATE).getBoolean("FACE_VERIFIED", false)
     }
 
     private fun observeViewModel() {
@@ -88,11 +99,12 @@ class LoginActivity : AppCompatActivity() {
                         saveUserId(userId)
                     }
 
-                    val faceRegistered = result.response.faceRegistered
-                    val lastFaceVerification = result.response.lastFaceVerification
+                    val faceRegistered = result.response.user?.faceRegistered
+                    val lastFaceVerification = result.response.user?.lastFaceVerification
 
                     val sharedPreferences = getSharedPreferences("PAMETNI_PAKETNIK_PREFS", Context.MODE_PRIVATE)
                     with(sharedPreferences.edit()) {
+                        putBoolean("FACE_VERIFIED", false)
                         putBoolean("FACE_REGISTERED", faceRegistered ?: false)
                         putString("LAST_FACE_VERIFICATION", lastFaceVerification)
                         apply()
