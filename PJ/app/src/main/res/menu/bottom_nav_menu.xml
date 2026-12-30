@@ -24,4 +24,5 @@
         android:title="@string/title_profile"/>
 
 
+<item android:id="@+id/navigation_routes" android:icon="@android:drawable/ic_menu_directions" android:title="Poti" />
 </menu>

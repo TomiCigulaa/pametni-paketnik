@@ -49,6 +49,10 @@ android {
 }
 
 dependencies {
+    androidTestImplementation("androidx.test:core:1.6.1")
+    implementation(project(":tsp-core"))
+    implementation("androidx.recyclerview:recyclerview:1.3.2")
+    implementation("org.maplibre.gl:android-sdk:11.8.0")
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
