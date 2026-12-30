@@ -6,6 +6,7 @@ import android.text.InputType
 import android.view.*
 import android.widget.*
 import androidx.core.widget.doAfterTextChanged
+import androidx.core.view.doOnLayout
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.ViewModelProvider
 import androidx.recyclerview.widget.LinearLayoutManager
@@ -280,7 +281,20 @@ class RoutesFragment : Fragment() {
                     val style =
                         """{"version":8,"sources":{"osm":{"type":"raster","tiles":["https://tile.openstreetmap.org/{z}/{x}/{y}.png"],"tileSize":256,"attribution":"© OpenStreetMap contributors"}},"layers":[{"id":"osm","type":"raster","source":"osm"}]}"""
                     ready.setStyle(Style.Builder().fromJson(style)) { draw(latest) }
-                    ready.moveCamera(CameraUpdateFactory.newLatLngZoom(LatLng(46.1, 14.9), 6.5))
+                    // Slovenia with a comfortable border for panning near the national boundary.
+                    val region = LatLngBounds.Builder()
+                        .include(LatLng(45.25, 13.2))
+                        .include(LatLng(47.05, 16.8))
+                        .build()
+                    ready.setLatLngBoundsForCameraTarget(region)
+                    mv.doOnLayout {
+                        val overview = ready.getCameraForLatLngBounds(region)
+                        if (overview != null) {
+                            ready.setMinZoomPreference(overview.zoom)
+                            ready.moveCamera(CameraUpdateFactory.newCameraPosition(overview))
+                            draw(latest)
+                        }
+                    }
                 }
             }
         order = label("")
