@@ -43,6 +43,19 @@ class RoutesFragment : Fragment() {
     private var scrollView: ScrollView? = null
     private var shownResult: RouteState? = null
 
+    private fun surfaceColor(): Int = com.google.android.material.color.MaterialColors.getColor(
+        requireContext(), com.google.android.material.R.attr.colorSurface, Color.WHITE)
+
+    private fun routeButton(): com.google.android.material.button.MaterialButton =
+        com.google.android.material.button.MaterialButton(requireContext()).apply {
+            isAllCaps = false
+            textSize = 15f
+            cornerRadius = (12 * resources.displayMetrics.density).toInt()
+            minHeight = (48 * resources.displayMetrics.density).toInt()
+            insetTop = (6 * resources.displayMetrics.density).toInt()
+            insetBottom = (6 * resources.displayMetrics.density).toInt()
+        }
+
     override fun onCreateView(
         inflater: LayoutInflater,
         container: ViewGroup?,
@@ -88,7 +101,7 @@ class RoutesFragment : Fragment() {
         }
         label("Izberi paketnike in način iskanja poti.").apply {
             textSize = 14f
-            setTextColor(Color.DKGRAY)
+            setTextColor(com.google.android.material.color.MaterialColors.getColor(this, com.google.android.material.R.attr.colorOnSurface))
         }
         val form = LinearLayout(requireContext()).apply { orientation = LinearLayout.VERTICAL }
         config = form
@@ -100,10 +113,10 @@ class RoutesFragment : Fragment() {
             setPadding(0, 20, 0, 6)
         })
         val target = RadioGroup(requireContext()).apply {
-            orientation = RadioGroup.HORIZONTAL
+            orientation = RadioGroup.VERTICAL
             setPadding(12, 4, 12, 4)
             background = android.graphics.drawable.GradientDrawable().apply {
-                setColor(Color.rgb(239, 246, 255))
+                setColor(surfaceColor())
                 cornerRadius = 16 * resources.displayMetrics.density
             }
         }
@@ -119,27 +132,54 @@ class RoutesFragment : Fragment() {
             textSize = 16f
             setPadding(4, 8, 4, 8)
         }
-        target.addView(shortest, RadioGroup.LayoutParams(0, -2, 1f))
-        target.addView(fastest, RadioGroup.LayoutParams(0, -2, 1f))
+        target.addView(shortest, RadioGroup.LayoutParams(-1, -2))
+        target.addView(fastest, RadioGroup.LayoutParams(-1, -2))
         target.check(if (model.time) fastest.id else shortest.id)
         target.setOnCheckedChangeListener { _, checkedId -> model.time = checkedId == fastest.id }
         form.addView(target)
-        form.addView(TextView(requireContext()).apply {
+        val advancedButton = routeButton().apply {
+            text = if (model.advancedExpanded) "Skrij napredne nastavitve ▲" else "Napredne nastavitve ▼"
+            contentDescription = "Napredne nastavitve"
+        }
+        form.addView(advancedButton)
+        val advanced = LinearLayout(requireContext()).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(16, 8, 16, 12)
+            background = android.graphics.drawable.GradientDrawable().apply {
+                setColor(surfaceColor())
+                cornerRadius = 16 * resources.displayMetrics.density
+            }
+            visibility = if (model.advancedExpanded) View.VISIBLE else View.GONE
+        }
+        form.addView(advanced)
+        advanced.addView(TextView(requireContext()).apply {
+            text = "Iskanje po seznamu"
+            textSize = 16f
+            setTypeface(null, android.graphics.Typeface.BOLD)
+        })
+        val search = EditText(requireContext()).apply {
+            hint = "Poišči kraj ali naslov"
+            setSingleLine(true)
+            setText(model.query)
+            contentDescription = hint
+        }
+        advanced.addView(search)
+        advanced.addView(TextView(requireContext()).apply {
             text = "Izberi kraj ali naslov"
             textSize = 18f
             setTypeface(null, android.graphics.Typeface.BOLD)
             setPadding(0, 20, 0, 4)
         })
         count = TextView(requireContext()).apply {
-            setTextColor(Color.DKGRAY)
+            setTextColor(com.google.android.material.color.MaterialColors.getColor(this, com.google.android.material.R.attr.colorOnSurface))
             setPadding(0, 0, 0, 4)
         }
-        form.addView(count)
+        advanced.addView(count)
         val actions = LinearLayout(requireContext()).apply { orientation = LinearLayout.HORIZONTAL }
-        form.addView(actions)
+        advanced.addView(actions)
         fun action(title: String, fn: () -> Unit) {
             actions.addView(
-                Button(requireContext()).apply {
+                routeButton().apply {
                     text = title
                     setOnClickListener { fn() }
                 },
@@ -160,34 +200,7 @@ class RoutesFragment : Fragment() {
             adapter = this@RoutesFragment.adapter
             isNestedScrollingEnabled = false
         }
-        form.addView(list, LinearLayout.LayoutParams(-1, (240 * resources.displayMetrics.density).toInt()))
-        val advancedButton = Button(requireContext()).apply {
-            text = if (model.advancedExpanded) "Skrij napredne nastavitve ▲" else "Napredne nastavitve ▼"
-            contentDescription = "Napredne nastavitve"
-        }
-        form.addView(advancedButton)
-        val advanced = LinearLayout(requireContext()).apply {
-            orientation = LinearLayout.VERTICAL
-            setPadding(16, 8, 16, 12)
-            background = android.graphics.drawable.GradientDrawable().apply {
-                setColor(Color.rgb(245, 247, 250))
-                cornerRadius = 16 * resources.displayMetrics.density
-            }
-            visibility = if (model.advancedExpanded) View.VISIBLE else View.GONE
-        }
-        form.addView(advanced)
-        advanced.addView(TextView(requireContext()).apply {
-            text = "Iskanje po seznamu"
-            textSize = 16f
-            setTypeface(null, android.graphics.Typeface.BOLD)
-        })
-        val search = EditText(requireContext()).apply {
-            hint = "Poišči kraj ali naslov"
-            setSingleLine(true)
-            setText(model.query)
-            contentDescription = hint
-        }
-        advanced.addView(search)
+        advanced.addView(list, LinearLayout.LayoutParams(-1, (240 * resources.displayMetrics.density).toInt()))
         advancedButton.setOnClickListener {
             model.advancedExpanded = !model.advancedExpanded
             advanced.visibility = if (model.advancedExpanded) View.VISIBLE else View.GONE
@@ -221,7 +234,7 @@ class RoutesFragment : Fragment() {
         field("Verjetnost mutacije (0–1)", model.mutation, true) { model.mutation = it }
         field("Največ ovrednotenj", model.budget, false) { model.budget = it }
         edit =
-            Button(requireContext()).apply {
+            routeButton().apply {
                 text = "Spremeni izbor in nastavitve"
                 setOnClickListener {
                     config?.visibility = View.VISIBLE
@@ -231,13 +244,13 @@ class RoutesFragment : Fragment() {
             }
         column.addView(edit)
         run =
-            Button(requireContext()).apply {
+            routeButton().apply {
                 text = "Izračunaj pot"
                 setOnClickListener { model.run() }
             }
         column.addView(run)
         cancel =
-            Button(requireContext()).apply {
+            routeButton().apply {
                 text = "Prekliči"
                 setOnClickListener { model.cancel() }
             }
