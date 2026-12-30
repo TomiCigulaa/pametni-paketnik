@@ -1,0 +1,3 @@
+distance asymmetric pairs 7843 geometry points 638831
+duration asymmetric pairs 7865 geometry points 640985
+PASS: all locations, both matrices, 31500 directed roads, 150 benchmark results

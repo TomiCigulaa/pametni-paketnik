@@ -1,0 +1,11 @@
+services:
+  distance:
+    image: ghcr.io/project-osrm/osrm-backend:v5.27.1
+    command: osrm-routed --algorithm ch --max-table-size 200 /data/slovenia.osrm
+    ports: ["5001:5000"]
+    volumes: ["./local/distance:/data:ro"]
+  duration:
+    image: ghcr.io/project-osrm/osrm-backend:v5.27.1
+    command: osrm-routed --algorithm ch --max-table-size 200 /data/slovenia.osrm
+    ports: ["5002:5000"]
+    volumes: ["./local/duration:/data:ro"]

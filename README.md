@@ -43,3 +43,9 @@ docker compose --env-file backend/.env --env-file frontend/.env down
 - Odjava počisti lokalno sejo. Obstoječa registracija obraza ostane na strežniku.
 - Preverjanje uporablja fotografijo in ne vključuje zaznavanja živosti osebe.
 - Izolirani testi prijave: v backendu zaženite `npx jest __tests__/face-login.test.js --runInBand`. Odzivi prepoznave in baze so v teh testih nadomeščeni. Dejanski potek s kamero preverite na telefonu.
+
+### Optimizacija poti med paketniki · UEA
+
+Android aplikacija ima zavihek **Poti** z izbiro 126 naslovov Direct4.me, nastavitvami genetskega algoritma ter optimizacijo kilometrov ali časa. Končna krožna pot je prikazana po cestah z obema metrikama. Izračun in cestni odseki delujejo lokalno na telefonu.
+
+[Navodila UEA, zagon in priprava oddaje](UEA/README.md) · [Rezultati preverjanja](UEA/TESTING.md) · [Primerjava parametrov](UEA/experiments/REPORT.md)

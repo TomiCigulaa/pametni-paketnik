@@ -1,0 +1,70 @@
+{
+  "13": {
+    "match": {
+      "osm_id": "GURS:100400000178604298",
+      "street": "Krtina",
+      "number": "144",
+      "city": "Krtina",
+      "postcode": "",
+      "lon": 14.6513442,
+      "lat": 46.1525673,
+      "score": 75.0,
+      "exact": false
+    },
+    "reason": "Dob is the postal locality; the supplied street address is in the settlement Krtina."
+  },
+  "26": {
+    "match": {
+      "osm_id": "GURS:100400000111525626",
+      "street": "Jesenice",
+      "number": "9",
+      "city": "Jesenice",
+      "postcode": "",
+      "lon": 15.6896337,
+      "lat": 45.8594586,
+      "score": 89.29,
+      "exact": false
+    },
+    "reason": "Jesenice na Dolenjskem is listed as Jesenice in GURS; coordinates are in the Brežice area."
+  },
+  "40": {
+    "match": {
+      "osm_id": "GURS:100400000125334544",
+      "street": "Partizanska cesta",
+      "number": "3",
+      "city": "Lenart v Slov. goricah",
+      "postcode": "",
+      "lon": 15.8306515,
+      "lat": 46.5773449,
+      "score": 96.43,
+      "exact": false
+    },
+    "reason": "GURS abbreviates Slovenskih as Slov. in the settlement name."
+  },
+  "92": {
+    "match": {
+      "osm_id": "GURS:100400000194498402",
+      "street": "Gornji Petrovci",
+      "number": "40e",
+      "city": "Gornji Petrovci",
+      "postcode": "",
+      "lon": 16.2176033,
+      "lat": 46.8030797,
+      "score": 93.18,
+      "exact": false
+    },
+    "reason": "Petrovci is the postal name; the address belongs to Gornji Petrovci."
+  },
+  "88": {
+    "match": {
+      "osm_id": 1864404587,
+      "street": "Industrijska cesta",
+      "number": "9",
+      "city": "Nova Gorica",
+      "postcode": "5000",
+      "lon": 13.6738601,
+      "lat": 45.9542876
+    },
+    "reason": "Exact local OSM post-office node with ref 5102, matching the source PDF postal branch and full address."
+  }
+}

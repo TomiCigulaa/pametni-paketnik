@@ -1,0 +1,2018 @@
+[
+  {
+    "id": 1,
+    "city": "Ajdovščina",
+    "address": "Goriška cesta 24",
+    "postcode": "5270",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.8873084,
+    "lon": 13.903102,
+    "geocoding": {
+      "source_id": "GURS:100400000110308313",
+      "street": "Goriška cesta",
+      "number": "24",
+      "city": "Ajdovščina",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 2,
+    "city": "Benedikt",
+    "address": "Čolnikov trg 9",
+    "postcode": "2234",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.6069635,
+    "lon": 15.8914406,
+    "geocoding": {
+      "source_id": "GURS:100400000125119655",
+      "street": "Čolnikov trg",
+      "number": "9",
+      "city": "Benedikt",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 3,
+    "city": "Bled",
+    "address": "Ljubljanska cesta 10",
+    "postcode": "4260",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.3674409,
+    "lon": 14.1112163,
+    "geocoding": {
+      "source_id": "GURS:100400000144113994",
+      "street": "Ljubljanska cesta",
+      "number": "10",
+      "city": "Bled",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 4,
+    "city": "Bohinjska Bistrica",
+    "address": "Trg svobode 2 C",
+    "postcode": "4264",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.2723402,
+    "lon": 13.9528311,
+    "geocoding": {
+      "source_id": "GURS:100400000175915176",
+      "street": "Trg svobode",
+      "number": "2c",
+      "city": "Bohinjska Bistrica",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 5,
+    "city": "Borovnica",
+    "address": "Molkov trg 12",
+    "postcode": "1353",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.9194618,
+    "lon": 14.3656905,
+    "geocoding": {
+      "source_id": "GURS:100400000155486149",
+      "street": "Molkov trg",
+      "number": "12",
+      "city": "Borovnica",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 6,
+    "city": "Bresternica",
+    "address": "Obrobna ulica 1",
+    "postcode": "2354",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.5671129,
+    "lon": 15.5783433,
+    "geocoding": {
+      "source_id": "GURS:100400000157544358",
+      "street": "Obrobna ulica",
+      "number": "1",
+      "city": "Bresternica",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 7,
+    "city": "Brezovica pri Ljubljani",
+    "address": "Podpeška cesta 20",
+    "postcode": "1351",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.0204668,
+    "lon": 14.4157073,
+    "geocoding": {
+      "source_id": "GURS:100400000184282964",
+      "street": "Podpeška cesta",
+      "number": "20",
+      "city": "Brezovica pri Ljubljani",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 8,
+    "city": "Brežice",
+    "address": "Ulica stare pravde 34",
+    "postcode": "8250",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.9048803,
+    "lon": 15.5933769,
+    "geocoding": {
+      "source_id": "GURS:100400000203677335",
+      "street": "Ulica stare pravde",
+      "number": "34",
+      "city": "Brežice",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 9,
+    "city": "Celje",
+    "address": "Krekov trg 9",
+    "postcode": "3101",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.2293898,
+    "lon": 15.2673241,
+    "geocoding": {
+      "source_id": "GURS:100400000112275114",
+      "street": "Krekov trg",
+      "number": "9",
+      "city": "Celje",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 10,
+    "city": "Črenšovci",
+    "address": "Ulica Prekmurske čete 14",
+    "postcode": "9232",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.569124,
+    "lon": 16.2935633,
+    "geocoding": {
+      "source_id": "GURS:100400000125765283",
+      "street": "Ulica Prekmurske čete",
+      "number": "14",
+      "city": "Črenšovci",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 11,
+    "city": "Črna na Koroškem",
+    "address": "Center 16",
+    "postcode": "2393",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.4708796,
+    "lon": 14.8504998,
+    "geocoding": {
+      "source_id": "GURS:100400000145142794",
+      "street": "Center",
+      "number": "16",
+      "city": "Črna na Koroškem",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 12,
+    "city": "Črnomelj",
+    "address": "Kolodvorska cesta 30 A",
+    "postcode": "8340",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.5747827,
+    "lon": 15.1905013,
+    "geocoding": {
+      "source_id": "GURS:100400000199986815",
+      "street": "Kolodvorska cesta",
+      "number": "30a",
+      "city": "Črnomelj",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 13,
+    "city": "Dob",
+    "address": "Krtina 144",
+    "postcode": "1233",
+    "description": "Bar Rožmarinka",
+    "lat": 46.1525673,
+    "lon": 14.6513442,
+    "geocoding": {
+      "source_id": "GURS:100400000178604298",
+      "street": "Krtina",
+      "number": "144",
+      "city": "Krtina",
+      "note": "Dob is the postal locality; the supplied street address is in the settlement Krtina."
+    }
+  },
+  {
+    "id": 14,
+    "city": "Dobova",
+    "address": "Ulica bratov Gerjovičev 52",
+    "postcode": "8257",
+    "description": "Ob nekdanji poštni poslovalnici",
+    "lat": 45.8950489,
+    "lon": 15.6600619,
+    "geocoding": {
+      "source_id": "GURS:100400000111421412",
+      "street": "Ulica bratov Gerjovičev",
+      "number": "52",
+      "city": "Dobova",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 15,
+    "city": "Dravograd",
+    "address": "Trg 4. julija 1",
+    "postcode": "2370",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.5892828,
+    "lon": 15.02409,
+    "geocoding": {
+      "source_id": "GURS:100400000115640546",
+      "street": "Trg 4. julija",
+      "number": "1",
+      "city": "Dravograd",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 16,
+    "city": "Gorišnica",
+    "address": "Gorišnica 79",
+    "postcode": "2272",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.4085803,
+    "lon": 16.012665,
+    "geocoding": {
+      "source_id": "GURS:100400000141718605",
+      "street": "Gorišnica",
+      "number": "79",
+      "city": "Gorišnica",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 17,
+    "city": "Gornja Radgona",
+    "address": "Cesta na Stadion 1",
+    "postcode": "9250",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.6751573,
+    "lon": 15.9941985,
+    "geocoding": {
+      "source_id": "GURS:100400000191284151",
+      "street": "Cesta na Stadion",
+      "number": "1",
+      "city": "Gornja Radgona",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 18,
+    "city": "Gornji Grad",
+    "address": "Podsmrečje 20",
+    "postcode": "3342",
+    "description": "Mercator",
+    "lat": 46.2935417,
+    "lon": 14.8046075,
+    "geocoding": {
+      "source_id": "GURS:100400000133642144",
+      "street": "Podsmrečje",
+      "number": "20",
+      "city": "Gornji Grad",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 19,
+    "city": "Gornji Grad",
+    "address": "Attemsov trg 8",
+    "postcode": "3342",
+    "description": "Poslovni objekt",
+    "lat": 46.2958812,
+    "lon": 14.804729,
+    "geocoding": {
+      "source_id": "GURS:100400000133629638",
+      "street": "Attemsov trg",
+      "number": "8",
+      "city": "Gornji Grad",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 20,
+    "city": "Grosuplje",
+    "address": "Partizanska cesta 7",
+    "postcode": "1290",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.9560887,
+    "lon": 14.657687,
+    "geocoding": {
+      "source_id": "GURS:100400000116654975",
+      "street": "Partizanska cesta",
+      "number": "7",
+      "city": "Grosuplje",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 21,
+    "city": "Idrija",
+    "address": "Vodnikova ulica 1",
+    "postcode": "5280",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.0013273,
+    "lon": 14.0261263,
+    "geocoding": {
+      "source_id": "GURS:100400000196750842",
+      "street": "Vodnikova ulica",
+      "number": "1",
+      "city": "Idrija",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 22,
+    "city": "Ivančna Gorica",
+    "address": "Ploščad Osvobodilne fronte 4",
+    "postcode": "1295",
+    "description": "",
+    "lat": 45.9383421,
+    "lon": 14.8058976,
+    "geocoding": {
+      "source_id": "GURS:100400000116775416",
+      "street": "Ploščad Osvobodilne fronte",
+      "number": "4",
+      "city": "Ivančna Gorica",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 23,
+    "city": "Ivanjkovci",
+    "address": "Ivanjkovci 9 B",
+    "postcode": "2259",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.4623515,
+    "lon": 16.157242,
+    "geocoding": {
+      "source_id": "GURS:100400000208857775",
+      "street": "Ivanjkovci",
+      "number": "9b",
+      "city": "Ivanjkovci",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 24,
+    "city": "Izola/Isola",
+    "address": "Cankarjev drevored 1",
+    "postcode": "6310",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.5369904,
+    "lon": 13.6607116,
+    "geocoding": {
+      "source_id": "GURS:100400000118666621",
+      "street": "Cankarjev drevored",
+      "number": "1",
+      "city": "Izola",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 25,
+    "city": "Jesenice",
+    "address": "Cesta Cirila Tavčarja 8",
+    "postcode": "4271",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.4395158,
+    "lon": 14.0431392,
+    "geocoding": {
+      "source_id": "GURS:100400000119105561",
+      "street": "Cesta Cirila Tavčarja",
+      "number": "8",
+      "city": "Jesenice",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 26,
+    "city": "Jesenice na Dolenjskem",
+    "address": "Jesenice 9",
+    "postcode": "8261",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.8594586,
+    "lon": 15.6896337,
+    "geocoding": {
+      "source_id": "GURS:100400000111525626",
+      "street": "Jesenice",
+      "number": "9",
+      "city": "Jesenice",
+      "note": "Jesenice na Dolenjskem is listed as Jesenice in GURS; coordinates are in the Brežice area."
+    }
+  },
+  {
+    "id": 27,
+    "city": "Kamnica",
+    "address": "Cesta v Rošpoh 18",
+    "postcode": "2351",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.5725161,
+    "lon": 15.6119416,
+    "geocoding": {
+      "source_id": "GURS:100400000157813944",
+      "street": "Cesta v Rošpoh",
+      "number": "18",
+      "city": "Kamnica",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 28,
+    "city": "Kamnik",
+    "address": "Ljubljanska cesta 14 A",
+    "postcode": "1241",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.2071387,
+    "lon": 14.5972967,
+    "geocoding": {
+      "source_id": "GURS:100400000180338950",
+      "street": "Ljubljanska cesta",
+      "number": "14a",
+      "city": "Kamnik",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 29,
+    "city": "Kidričevo",
+    "address": "Kopališka ulica 2",
+    "postcode": "2325",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.4034577,
+    "lon": 15.7970421,
+    "geocoding": {
+      "source_id": "GURS:100400000141967145",
+      "street": "Kopališka ulica",
+      "number": "2",
+      "city": "Kidričevo",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 30,
+    "city": "Kobilje",
+    "address": "Kobilje 30",
+    "postcode": "9227",
+    "description": "Občina Kobilje",
+    "lat": 46.6844483,
+    "lon": 16.3928708,
+    "geocoding": {
+      "source_id": "GURS:100400000126083900",
+      "street": "Kobilje",
+      "number": "30",
+      "city": "Kobilje",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 31,
+    "city": "Kočevje",
+    "address": "Ljubljanska cesta 23",
+    "postcode": "1330",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.6418791,
+    "lon": 14.8562224,
+    "geocoding": {
+      "source_id": "GURS:100400000120368760",
+      "street": "Ljubljanska cesta",
+      "number": "23",
+      "city": "Kočevje",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 32,
+    "city": "Komenda",
+    "address": "Glavarjeva cesta 39",
+    "postcode": "1218",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.202763,
+    "lon": 14.5415572,
+    "geocoding": {
+      "source_id": "GURS:100400000119806861",
+      "street": "Glavarjeva cesta",
+      "number": "39",
+      "city": "Komenda",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 33,
+    "city": "Koper",
+    "address": "Kolodvorska cesta 9",
+    "postcode": "6104",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.5402845,
+    "lon": 13.7390259,
+    "geocoding": {
+      "source_id": "GURS:100400000121494508",
+      "street": "Kolodvorska cesta",
+      "number": "9",
+      "city": "Koper",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 34,
+    "city": "Kranj",
+    "address": "Dražgoška ulica 8",
+    "postcode": "4101",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.2485584,
+    "lon": 14.3565512,
+    "geocoding": {
+      "source_id": "GURS:100400000122358108",
+      "street": "Dražgoška ulica",
+      "number": "8",
+      "city": "Kranj",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 35,
+    "city": "Kranj",
+    "address": "Škofjeloška cesta 17",
+    "postcode": "4103",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.2309643,
+    "lon": 14.3462555,
+    "geocoding": {
+      "source_id": "GURS:100400000174726319",
+      "street": "Škofjeloška cesta",
+      "number": "17",
+      "city": "Kranj",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 36,
+    "city": "Kranj",
+    "address": "Jezerska cesta 41",
+    "postcode": "4104",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.2473136,
+    "lon": 14.3688859,
+    "geocoding": {
+      "source_id": "GURS:100400000122424090",
+      "street": "Jezerska cesta",
+      "number": "41",
+      "city": "Kranj",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 37,
+    "city": "Kranj",
+    "address": "Ulica Lojzeta Hrovata 2",
+    "postcode": "4105",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.2376678,
+    "lon": 14.3655086,
+    "geocoding": {
+      "source_id": "GURS:100400000122795580",
+      "street": "Ulica Lojzeta Hrovata",
+      "number": "2",
+      "city": "Kranj",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 38,
+    "city": "Kranjska Gora",
+    "address": "Borovška cesta 92",
+    "postcode": "4280",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.4849612,
+    "lon": 13.7821421,
+    "geocoding": {
+      "source_id": "GURS:100400000119277857",
+      "street": "Borovška cesta",
+      "number": "92",
+      "city": "Kranjska Gora",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 39,
+    "city": "Krško",
+    "address": "Trg Matije Gubca 1",
+    "postcode": "8271",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.9579615,
+    "lon": 15.4943484,
+    "geocoding": {
+      "source_id": "GURS:100400000124080643",
+      "street": "Trg Matije Gubca",
+      "number": "1",
+      "city": "Krško",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 40,
+    "city": "Lenart v Slovenskih goricah",
+    "address": "Partizanska cesta 3",
+    "postcode": "2230",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.5773449,
+    "lon": 15.8306515,
+    "geocoding": {
+      "source_id": "GURS:100400000125334544",
+      "street": "Partizanska cesta",
+      "number": "3",
+      "city": "Lenart v Slov. goricah",
+      "note": "GURS abbreviates Slovenskih as Slov. in the settlement name."
+    }
+  },
+  {
+    "id": 41,
+    "city": "Lendava/Lendva",
+    "address": "Trg ljudske pravice 7",
+    "postcode": "9220",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.5617149,
+    "lon": 16.4549433,
+    "geocoding": {
+      "source_id": "GURS:100400000126169451",
+      "street": "Trg Ljudske pravice",
+      "number": "7",
+      "city": "Lendava",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 42,
+    "city": "Lesce",
+    "address": "Alpska cesta 37 B",
+    "postcode": "4248",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.3612907,
+    "lon": 14.1580869,
+    "geocoding": {
+      "source_id": "GURS:100400000175778756",
+      "street": "Alpska cesta",
+      "number": "37b",
+      "city": "Lesce",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 43,
+    "city": "Ljubljana",
+    "address": "Poljanski nasip 30",
+    "postcode": "1104",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.0506953,
+    "lon": 14.5149949,
+    "geocoding": {
+      "source_id": "GURS:100400000127970790",
+      "street": "Poljanski nasip",
+      "number": "30",
+      "city": "Ljubljana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 44,
+    "city": "Ljubljana",
+    "address": "Pražakova ulica 3",
+    "postcode": "1106",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.056958,
+    "lon": 14.5066817,
+    "geocoding": {
+      "source_id": "GURS:100400000127979403",
+      "street": "Pražakova ulica",
+      "number": "3",
+      "city": "Ljubljana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 45,
+    "city": "Ljubljana",
+    "address": "Zaloška cesta 57",
+    "postcode": "1110",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.0563108,
+    "lon": 14.5347191,
+    "geocoding": {
+      "source_id": "GURS:100400000128403577",
+      "street": "Zaloška cesta",
+      "number": "57",
+      "city": "Ljubljana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 46,
+    "city": "Ljubljana",
+    "address": "Dunajska cesta 141",
+    "postcode": "1113",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.0801329,
+    "lon": 14.5123192,
+    "geocoding": {
+      "source_id": "GURS:100400000127787244",
+      "street": "Dunajska cesta",
+      "number": "141",
+      "city": "Ljubljana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 47,
+    "city": "Ljubljana",
+    "address": "Riharjeva ulica 38",
+    "postcode": "1115",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.039021,
+    "lon": 14.4993479,
+    "geocoding": {
+      "source_id": "GURS:100400000131339727",
+      "street": "Riharjeva ulica",
+      "number": "38",
+      "city": "Ljubljana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 48,
+    "city": "Ljubljana",
+    "address": "Vodnikova cesta 235",
+    "postcode": "1117",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.0786241,
+    "lon": 14.4724208,
+    "geocoding": {
+      "source_id": "GURS:100400000129429407",
+      "street": "Vodnikova cesta",
+      "number": "235",
+      "city": "Ljubljana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 49,
+    "city": "Ljubljana",
+    "address": "Resljeva cesta 14",
+    "postcode": "1124",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.0543315,
+    "lon": 14.5110473,
+    "geocoding": {
+      "source_id": "GURS:100400000127998452",
+      "street": "Resljeva cesta",
+      "number": "14",
+      "city": "Ljubljana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 50,
+    "city": "Ljubljana",
+    "address": "Letališka cesta 12",
+    "postcode": "1122",
+    "description": "1A Avto Letališka",
+    "lat": 46.0607187,
+    "lon": 14.54793,
+    "geocoding": {
+      "source_id": "GURS:100400000239569340",
+      "street": "Letališka cesta",
+      "number": "12",
+      "city": "Ljubljana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 51,
+    "city": "Ljubljana",
+    "address": "Tacenska cesta 94",
+    "postcode": "1133",
+    "description": "As Mlakar Tacen Lj.",
+    "lat": 46.113334,
+    "lon": 14.4622316,
+    "geocoding": {
+      "source_id": "GURS:100400000129712810",
+      "street": "Tacenska cesta",
+      "number": "94",
+      "city": "Ljubljana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 52,
+    "city": "Ljubljana",
+    "address": "Hrvaška ulica 8",
+    "postcode": "1122",
+    "description": "Center Desetka",
+    "lat": 46.0670776,
+    "lon": 14.545086,
+    "geocoding": {
+      "source_id": "GURS:100400000243594508",
+      "street": "Hrvaška ulica",
+      "number": "8",
+      "city": "Ljubljana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 53,
+    "city": "Ljubljana",
+    "address": "Ob železnici 22",
+    "postcode": "1110",
+    "description": "Direct4me HQ",
+    "lat": 46.059323,
+    "lon": 14.5364386,
+    "geocoding": {
+      "source_id": "GURS:100400000242378184",
+      "street": "Ob železnici",
+      "number": "22",
+      "city": "Ljubljana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 54,
+    "city": "Ljubljana",
+    "address": "Hranilniška ulica 1",
+    "postcode": "1116",
+    "description": "Gostilna Raubar",
+    "lat": 46.0642997,
+    "lon": 14.5065904,
+    "geocoding": {
+      "source_id": "GURS:100400000127231136",
+      "street": "Hranilniška ulica",
+      "number": "1",
+      "city": "Ljubljana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 55,
+    "city": "Ljubljana",
+    "address": "Dunajska cesta 145",
+    "postcode": "1113",
+    "description": "Gostilnica Vinka",
+    "lat": 46.0804306,
+    "lon": 14.5124976,
+    "geocoding": {
+      "source_id": "GURS:100400000127787673",
+      "street": "Dunajska cesta",
+      "number": "145",
+      "city": "Ljubljana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 56,
+    "city": "Ljubljana",
+    "address": "Litijska cesta 140",
+    "postcode": "1119",
+    "description": "Hayat Market Litijska",
+    "lat": 46.0448202,
+    "lon": 14.5595207,
+    "geocoding": {
+      "source_id": "GURS:100400000128220492",
+      "street": "Litijska cesta",
+      "number": "140",
+      "city": "Ljubljana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 57,
+    "city": "Ljubljana",
+    "address": "Tehnološki park 22a",
+    "postcode": "1125",
+    "description": "Tehnološki park Ljubljana",
+    "lat": 46.0506445,
+    "lon": 14.4595451,
+    "geocoding": {
+      "source_id": "GURS:100400000242792517",
+      "street": "Tehnološki park",
+      "number": "22a",
+      "city": "Ljubljana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 58,
+    "city": "Ljubljana",
+    "address": "Tržaška cesta 89",
+    "postcode": "1111",
+    "description": "Vulkanizerstvo Pečar Tržaška",
+    "lat": 46.0417658,
+    "lon": 14.4773714,
+    "geocoding": {
+      "source_id": "GURS:100400000183852288",
+      "street": "Tržaška cesta",
+      "number": "89",
+      "city": "Ljubljana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 59,
+    "city": "Ljubljana",
+    "address": "Cesta dveh cesarjev 73",
+    "postcode": "1123",
+    "description": "Petrol Barje - jug",
+    "lat": 46.0289833,
+    "lon": 14.4783626,
+    "geocoding": {
+      "source_id": "GURS:100400000245164995",
+      "street": "Cesta dveh cesarjev",
+      "number": "73",
+      "city": "Ljubljana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 60,
+    "city": "Ljubljana",
+    "address": "Cesta dveh cesarjev 71",
+    "postcode": "1123",
+    "description": "Petrol Barje - sever",
+    "lat": 46.0290398,
+    "lon": 14.4819745,
+    "geocoding": {
+      "source_id": "GURS:100400000245164987",
+      "street": "Cesta dveh cesarjev",
+      "number": "71",
+      "city": "Ljubljana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 61,
+    "city": "Ljubljana - Črnuče",
+    "address": "Dunajska cesta 361",
+    "postcode": "1231",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.1025104,
+    "lon": 14.5296612,
+    "geocoding": {
+      "source_id": "GURS:100400000127801763",
+      "street": "Dunajska cesta",
+      "number": "361",
+      "city": "Ljubljana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 62,
+    "city": "Ljubljana - Polje",
+    "address": "Zadobrovška cesta 14",
+    "postcode": "1260",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.0560523,
+    "lon": 14.5843612,
+    "geocoding": {
+      "source_id": "GURS:100400000128921446",
+      "street": "Zadobrovška cesta",
+      "number": "14",
+      "city": "Ljubljana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 63,
+    "city": "Ljubljana - Šentvid",
+    "address": "Prušnikova ulica 2",
+    "postcode": "1210",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.0904293,
+    "lon": 14.4725281,
+    "geocoding": {
+      "source_id": "GURS:100400000129811802",
+      "street": "Prušnikova ulica",
+      "number": "2",
+      "city": "Ljubljana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 64,
+    "city": "Makole",
+    "address": "Makole 37",
+    "postcode": "2321",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.3173706,
+    "lon": 15.6667581,
+    "geocoding": {
+      "source_id": "GURS:100400000148425436",
+      "street": "Makole",
+      "number": "37",
+      "city": "Makole",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 65,
+    "city": "Malečnik",
+    "address": "Malečnik 56",
+    "postcode": "2229",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.5555957,
+    "lon": 15.6934845,
+    "geocoding": {
+      "source_id": "GURS:100400000189876604",
+      "street": "Malečnik",
+      "number": "56",
+      "city": "Malečnik",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 66,
+    "city": "Maribor",
+    "address": "Dominkuševa ulica 4",
+    "postcode": "2116",
+    "description": "Mala tržnica",
+    "lat": 46.5634334,
+    "lon": 15.6566577,
+    "geocoding": {
+      "source_id": "GURS:100400000158160741",
+      "street": "Dominkuševa ulica",
+      "number": "4",
+      "city": "Maribor",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 67,
+    "city": "Maribor",
+    "address": "Istrska ulica 49",
+    "postcode": "2104",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.548486,
+    "lon": 15.6743032,
+    "geocoding": {
+      "source_id": "GURS:100400000158307516",
+      "street": "Istrska ulica",
+      "number": "49",
+      "city": "Maribor",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 68,
+    "city": "Maribor",
+    "address": "Gosposvetska cesta 83",
+    "postcode": "2101",
+    "description": "7",
+    "lat": 46.5629974,
+    "lon": 15.626926,
+    "geocoding": {
+      "source_id": "GURS:100400000158244768",
+      "street": "Gosposvetska cesta",
+      "number": "83",
+      "city": "Maribor",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 69,
+    "city": "Maribor",
+    "address": "Gosposvetska cesta 84",
+    "postcode": "2101",
+    "description": "PC Meltal - parkirišče",
+    "lat": 46.5629116,
+    "lon": 15.6294425,
+    "geocoding": {
+      "source_id": "GURS:100400000158244842",
+      "street": "Gosposvetska cesta",
+      "number": "84",
+      "city": "Maribor",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 70,
+    "city": "Maribor",
+    "address": "Pohorska ulica 21a",
+    "postcode": "2115",
+    "description": "Tržnica Radvanje",
+    "lat": 46.5384291,
+    "lon": 15.6048311,
+    "geocoding": {
+      "source_id": "GURS:100400000189796679",
+      "street": "Pohorska ulica",
+      "number": "21a",
+      "city": "Maribor",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 71,
+    "city": "Maribor",
+    "address": "Prvomajska ulica 35",
+    "postcode": "2105",
+    "description": "Tržnica Tezno",
+    "lat": 46.532389,
+    "lon": 15.6699975,
+    "geocoding": {
+      "source_id": "GURS:100400000158803845",
+      "street": "Prvomajska ulica",
+      "number": "35",
+      "city": "Maribor",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 72,
+    "city": "Maribor",
+    "address": "Radvanjska cesta 63",
+    "postcode": "2103",
+    "description": "MČ Nova vas",
+    "lat": 46.5426578,
+    "lon": 15.631438,
+    "geocoding": {
+      "source_id": "GURS:100400000158830061",
+      "street": "Radvanjska cesta",
+      "number": "63",
+      "city": "Maribor",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 73,
+    "city": "Maribor",
+    "address": "Razlagova ulica 3",
+    "postcode": "2116",
+    "description": "MB Rakušev trg",
+    "lat": 46.5622254,
+    "lon": 15.6507735,
+    "geocoding": {
+      "source_id": "GURS:100400000158847974",
+      "street": "Razlagova ulica",
+      "number": "3",
+      "city": "Maribor",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 74,
+    "city": "Maribor",
+    "address": "Šarhova ulica 53",
+    "postcode": "2106",
+    "description": "MČ Studenci",
+    "lat": 46.5510684,
+    "lon": 15.6218332,
+    "geocoding": {
+      "source_id": "GURS:100400000158962641",
+      "street": "Šarhova ulica",
+      "number": "53",
+      "city": "Maribor",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 75,
+    "city": "Maribor",
+    "address": "Šarhova ulica 59 A",
+    "postcode": "2106",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.5514138,
+    "lon": 15.6211851,
+    "geocoding": {
+      "source_id": "GURS:100400000158963458",
+      "street": "Šarhova ulica",
+      "number": "59a",
+      "city": "Maribor",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 76,
+    "city": "Maribor",
+    "address": "Tyrševa ulica 23",
+    "postcode": "2101",
+    "description": "1",
+    "lat": 46.5636544,
+    "lon": 15.6462775,
+    "geocoding": {
+      "source_id": "GURS:100400000159049174",
+      "street": "Tyrševa ulica",
+      "number": "23",
+      "city": "Maribor",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 77,
+    "city": "Maribor",
+    "address": "Ulica heroja Šlandra 15",
+    "postcode": "2116",
+    "description": "MOM Ulica heroja Šlandra",
+    "lat": 46.5587071,
+    "lon": 15.6540313,
+    "geocoding": {
+      "source_id": "GURS:100400000159085210",
+      "street": "Ulica heroja Šlandra",
+      "number": "15",
+      "city": "Maribor",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 78,
+    "city": "Mengeš",
+    "address": "Trdinov trg 8 A",
+    "postcode": "1234",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.162947,
+    "lon": 14.5686141,
+    "geocoding": {
+      "source_id": "GURS:100400000178429860",
+      "street": "Trdinov trg",
+      "number": "8a",
+      "city": "Mengeš",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 79,
+    "city": "Metlika",
+    "address": "Naselje Borisa Kidriča 2",
+    "postcode": "8330",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.6449407,
+    "lon": 15.3167949,
+    "geocoding": {
+      "source_id": "GURS:100400000133509814",
+      "street": "Naselje Borisa Kidriča",
+      "number": "2",
+      "city": "Metlika",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 80,
+    "city": "Mirna",
+    "address": "Cesta na Fužine 3",
+    "postcode": "8233",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.9525006,
+    "lon": 15.0599702,
+    "geocoding": {
+      "source_id": "GURS:100400000153977644",
+      "street": "Cesta na Fužine",
+      "number": "3",
+      "city": "Mirna",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 81,
+    "city": "Moravče",
+    "address": "Vegova ulica 1",
+    "postcode": "1251",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.1355298,
+    "lon": 14.744662,
+    "geocoding": {
+      "source_id": "GURS:100400000114980604",
+      "street": "Vegova ulica",
+      "number": "1",
+      "city": "Moravče",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 82,
+    "city": "Mozirje",
+    "address": "Savinjska cesta 3",
+    "postcode": "3330",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.3388494,
+    "lon": 14.9602112,
+    "geocoding": {
+      "source_id": "GURS:100400000133814024",
+      "street": "Savinjska cesta",
+      "number": "3",
+      "city": "Mozirje",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 83,
+    "city": "Murska Sobota",
+    "address": "Trg Zmage 6",
+    "postcode": "9101",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.6608809,
+    "lon": 16.1638627,
+    "geocoding": {
+      "source_id": "GURS:100400000194918623",
+      "street": "Trg zmage",
+      "number": "6",
+      "city": "Murska Sobota",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 84,
+    "city": "Murska Sobota",
+    "address": "Ulica Štefana Kovača 43",
+    "postcode": "9101",
+    "description": "Maximus Murska sobota",
+    "lat": 46.6618325,
+    "lon": 16.1453404,
+    "geocoding": {
+      "source_id": "GURS:100400000194945196",
+      "street": "Ulica Štefana Kovača",
+      "number": "43",
+      "city": "Murska Sobota",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 85,
+    "city": "Muta",
+    "address": "Glavni trg 31",
+    "postcode": "2366",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.610032,
+    "lon": 15.1633683,
+    "geocoding": {
+      "source_id": "GURS:100400000143724585",
+      "street": "Glavni trg",
+      "number": "31",
+      "city": "Muta",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 86,
+    "city": "Naklo",
+    "address": "Glavna cesta 24",
+    "postcode": "4202",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.2729106,
+    "lon": 14.3156817,
+    "geocoding": {
+      "source_id": "GURS:100400000122921129",
+      "street": "Glavna cesta",
+      "number": "24",
+      "city": "Naklo",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 87,
+    "city": "Nova Gorica",
+    "address": "Kidričeva ulica 19",
+    "postcode": "5101",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.9555059,
+    "lon": 13.6481097,
+    "geocoding": {
+      "source_id": "GURS:100400000136859323",
+      "street": "Kidričeva ulica",
+      "number": "19",
+      "city": "Nova Gorica",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 88,
+    "city": "Nova Gorica",
+    "address": "Industrijska cesta 9",
+    "postcode": "5102",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.9542876,
+    "lon": 13.6738601,
+    "geocoding": {
+      "source_id": 1864404587,
+      "street": "Industrijska cesta",
+      "number": "9",
+      "city": "Nova Gorica",
+      "note": "Exact local OSM post-office node with ref 5102, matching the source PDF postal branch and full address."
+    }
+  },
+  {
+    "id": 89,
+    "city": "Novo mesto",
+    "address": "Ulica Slavka Gruma 7",
+    "postcode": "8102",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.7986377,
+    "lon": 15.1552948,
+    "geocoding": {
+      "source_id": "GURS:100400000201462490",
+      "street": "Ulica Slavka Gruma",
+      "number": "7",
+      "city": "Novo mesto",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 90,
+    "city": "Novo mesto",
+    "address": "Novi trg 7",
+    "postcode": "8105",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.8048067,
+    "lon": 15.1643306,
+    "geocoding": {
+      "source_id": "GURS:100400000138510346",
+      "street": "Novi trg",
+      "number": "7",
+      "city": "Novo mesto",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 91,
+    "city": "Ormož",
+    "address": "Poštna ulica 2",
+    "postcode": "2270",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.4080139,
+    "lon": 16.1487564,
+    "geocoding": {
+      "source_id": "GURS:100400000139951846",
+      "street": "Poštna ulica",
+      "number": "2",
+      "city": "Ormož",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 92,
+    "city": "Petrovci",
+    "address": "Gornji Petrovci 40 E",
+    "postcode": "9203",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.8030797,
+    "lon": 16.2176033,
+    "geocoding": {
+      "source_id": "GURS:100400000194498402",
+      "street": "Gornji Petrovci",
+      "number": "40e",
+      "city": "Gornji Petrovci",
+      "note": "Petrovci is the postal name; the address belongs to Gornji Petrovci."
+    }
+  },
+  {
+    "id": 93,
+    "city": "Polzela",
+    "address": "Malteška cesta 38",
+    "postcode": "3313",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.2806913,
+    "lon": 15.0762623,
+    "geocoding": {
+      "source_id": "GURS:100400000212271880",
+      "street": "Malteška cesta",
+      "number": "38",
+      "city": "Polzela",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 94,
+    "city": "Postojna",
+    "address": "Ulica 1. maja 2 A",
+    "postcode": "6230",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.7742901,
+    "lon": 14.2137825,
+    "geocoding": {
+      "source_id": "GURS:100400000141097901",
+      "street": "Ulica 1. maja",
+      "number": "2a",
+      "city": "Postojna",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 95,
+    "city": "Preddvor",
+    "address": "Šiška 1",
+    "postcode": "4205",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.3021284,
+    "lon": 14.4205718,
+    "geocoding": {
+      "source_id": "GURS:100400000123086559",
+      "street": "Šiška",
+      "number": "1",
+      "city": "Preddvor",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 96,
+    "city": "Prevalje",
+    "address": "Trg 32 A",
+    "postcode": "2391",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.5451154,
+    "lon": 14.9145406,
+    "geocoding": {
+      "source_id": "GURS:100400000145423889",
+      "street": "Trg",
+      "number": "32a",
+      "city": "Prevalje",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 97,
+    "city": "Ptuj",
+    "address": "Mariborska Cesta 19",
+    "postcode": "2251",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.416588,
+    "lon": 15.8598832,
+    "geocoding": {
+      "source_id": "GURS:100400000142566102",
+      "street": "Mariborska cesta",
+      "number": "19",
+      "city": "Ptuj",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 98,
+    "city": "Rače",
+    "address": "Ljubljanska cesta 14",
+    "postcode": "2327",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.4534854,
+    "lon": 15.6747179,
+    "geocoding": {
+      "source_id": "GURS:100400000188977338",
+      "street": "Ljubljanska cesta",
+      "number": "14",
+      "city": "Rače",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 99,
+    "city": "Radenci",
+    "address": "Panonska cesta 5",
+    "postcode": "9252",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.6425934,
+    "lon": 16.0392954,
+    "geocoding": {
+      "source_id": "GURS:100400000116261060",
+      "street": "Panonska cesta",
+      "number": "5",
+      "city": "Radenci",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 100,
+    "city": "Ravne na Koroškem",
+    "address": "Trg svobode 19",
+    "postcode": "2390",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.5446745,
+    "lon": 14.9662286,
+    "geocoding": {
+      "source_id": "GURS:100400000145489559",
+      "street": "Trg svobode",
+      "number": "19",
+      "city": "Ravne na Koroškem",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 101,
+    "city": "Ribnica",
+    "address": "Kolodvorska ulica 2",
+    "postcode": "1310",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.7403627,
+    "lon": 14.7272962,
+    "geocoding": {
+      "source_id": "GURS:100400000145801662",
+      "street": "Kolodvorska ulica",
+      "number": "2",
+      "city": "Ribnica",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 102,
+    "city": "Selnica ob Dravi",
+    "address": "Slovenski trg 4",
+    "postcode": "2352",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.5514982,
+    "lon": 15.4930338,
+    "geocoding": {
+      "source_id": "GURS:100400000161095413",
+      "street": "Slovenski trg",
+      "number": "4",
+      "city": "Selnica ob Dravi",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 103,
+    "city": "Sevnica",
+    "address": "Trg svobode 9",
+    "postcode": "8290",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.009772,
+    "lon": 15.3029368,
+    "geocoding": {
+      "source_id": "GURS:100400000146508142",
+      "street": "Trg svobode",
+      "number": "9",
+      "city": "Sevnica",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 104,
+    "city": "Sežana",
+    "address": "Partizanska cesta 48 A",
+    "postcode": "6210",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.7075338,
+    "lon": 13.8686083,
+    "geocoding": {
+      "source_id": "GURS:100400000147328615",
+      "street": "Partizanska cesta",
+      "number": "48a",
+      "city": "Sežana",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 105,
+    "city": "Slovenj Gradec",
+    "address": "Kidričeva ulica 3a",
+    "postcode": "2380",
+    "description": "Kivi Com Slovenj Gradec",
+    "lat": 46.5122991,
+    "lon": 15.0797784,
+    "geocoding": {
+      "source_id": "GURS:100400000147915403",
+      "street": "Kidričeva ulica",
+      "number": "3a",
+      "city": "Slovenj Gradec",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 106,
+    "city": "Spodnji Duplek",
+    "address": "Cesta k Dravi 5",
+    "postcode": "2241",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.5002602,
+    "lon": 15.7498719,
+    "geocoding": {
+      "source_id": "GURS:100400000159988579",
+      "street": "Cesta k Dravi",
+      "number": "5",
+      "city": "Spodnji Duplek",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 107,
+    "city": "Šempeter pri Gorici",
+    "address": "Vrtojbenska cesta 19 C",
+    "postcode": "5290",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.9283507,
+    "lon": 13.6405432,
+    "geocoding": {
+      "source_id": "GURS:100400000198048872",
+      "street": "Vrtojbenska cesta",
+      "number": "19c",
+      "city": "Šempeter pri Gorici",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 108,
+    "city": "Šenčur",
+    "address": "Gasilska cesta 2 A",
+    "postcode": "4208",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.2423255,
+    "lon": 14.4191269,
+    "geocoding": {
+      "source_id": "GURS:100400000165223763",
+      "street": "Gasilska cesta",
+      "number": "2a",
+      "city": "Šenčur",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 109,
+    "city": "Šentjernej",
+    "address": "Prvomajska cesta 3",
+    "postcode": "8310",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.8439413,
+    "lon": 15.3388565,
+    "geocoding": {
+      "source_id": "GURS:100400000201471053",
+      "street": "Prvomajska cesta",
+      "number": "3",
+      "city": "Šentjernej",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 110,
+    "city": "Šentjur",
+    "address": "Mestni trg 5a",
+    "postcode": "3230",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.2166139,
+    "lon": 15.3946588,
+    "geocoding": {
+      "source_id": "GURS:100400000166867782",
+      "street": "Mestni trg",
+      "number": "5a",
+      "city": "Šentjur",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 111,
+    "city": "Škofja Loka",
+    "address": "Kapucinski trg 14",
+    "postcode": "4221",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.166845,
+    "lon": 14.3058745,
+    "geocoding": {
+      "source_id": "GURS:100400000151134990",
+      "street": "Kapucinski trg",
+      "number": "14",
+      "city": "Škofja Loka",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 112,
+    "city": "Šmarje pri Jelšah",
+    "address": "Aškerčev trg 26",
+    "postcode": "3240",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.2286528,
+    "lon": 15.5184361,
+    "geocoding": {
+      "source_id": "GURS:100400000152296160",
+      "street": "Aškerčev trg",
+      "number": "26",
+      "city": "Šmarje pri Jelšah",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 113,
+    "city": "Tolmin",
+    "address": "Trg maršala Tita 10",
+    "postcode": "5220",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.183126,
+    "lon": 13.7335779,
+    "geocoding": {
+      "source_id": "GURS:100400000153192913",
+      "street": "Trg maršala Tita",
+      "number": "10",
+      "city": "Tolmin",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 114,
+    "city": "Trbovlje",
+    "address": "Trg revolucije 27",
+    "postcode": "1420",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.1482058,
+    "lon": 15.0416966,
+    "geocoding": {
+      "source_id": "GURS:100400000153562198",
+      "street": "Trg revolucije",
+      "number": "27",
+      "city": "Trbovlje",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 115,
+    "city": "Trbovlje",
+    "address": "Trg Franca Fakina 4",
+    "postcode": "1422",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.1604013,
+    "lon": 15.0536828,
+    "geocoding": {
+      "source_id": "GURS:100400000153552041",
+      "street": "Trg Franca Fakina",
+      "number": "4",
+      "city": "Trbovlje",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 116,
+    "city": "Trebnje",
+    "address": "Goliev trg 11",
+    "postcode": "8210",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.9075184,
+    "lon": 15.0072824,
+    "geocoding": {
+      "source_id": "GURS:100400000154267649",
+      "street": "Goliev trg",
+      "number": "11",
+      "city": "Trebnje",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 117,
+    "city": "Tržič",
+    "address": "Predilniška cesta 10",
+    "postcode": "4290",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.3616252,
+    "lon": 14.3071284,
+    "geocoding": {
+      "source_id": "GURS:100400000154703643",
+      "street": "Predilniška cesta",
+      "number": "10",
+      "city": "Tržič",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 118,
+    "city": "Velenje",
+    "address": "Kidričeva cesta 2a",
+    "postcode": "3320",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.3604503,
+    "lon": 15.1191277,
+    "geocoding": {
+      "source_id": "GURS:100400000155177193",
+      "street": "Kidričeva cesta",
+      "number": "2a",
+      "city": "Velenje",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 119,
+    "city": "Vrhnika",
+    "address": "Poštna ulica 2",
+    "postcode": "1360",
+    "description": "Ob poštni poslovalnici",
+    "lat": 45.9634638,
+    "lon": 14.2955425,
+    "geocoding": {
+      "source_id": "GURS:100400000155917572",
+      "street": "Poštna ulica",
+      "number": "2",
+      "city": "Vrhnika",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 120,
+    "city": "Vrhnika",
+    "address": "Tržaška cesta 32",
+    "postcode": "1360",
+    "description": "Kulturni center Vrhnika",
+    "lat": 45.9596319,
+    "lon": 14.2928173,
+    "geocoding": {
+      "source_id": "GURS:100400000155887304",
+      "street": "Tržaška cesta",
+      "number": "32",
+      "city": "Vrhnika",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 121,
+    "city": "Zagorje ob Savi",
+    "address": "Cesta zmage 28",
+    "postcode": "1410",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.1306864,
+    "lon": 14.9962471,
+    "geocoding": {
+      "source_id": "GURS:100400000186919654",
+      "street": "Cesta zmage",
+      "number": "28",
+      "city": "Zagorje ob Savi",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 122,
+    "city": "Zgornja Polskava",
+    "address": "Mariborska ulica 26",
+    "postcode": "2314",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.4263297,
+    "lon": 15.6112145,
+    "geocoding": {
+      "source_id": "GURS:100400000149108833",
+      "street": "Mariborska ulica",
+      "number": "26",
+      "city": "Zgornja Polskava",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 123,
+    "city": "Žalec",
+    "address": "Ulica heroja Staneta 1",
+    "postcode": "3310",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.2526685,
+    "lon": 15.1599176,
+    "geocoding": {
+      "source_id": "GURS:100400000157477146",
+      "street": "Ulica heroja Staneta",
+      "number": "1",
+      "city": "Žalec",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 124,
+    "city": "Železniki",
+    "address": "Na Kresu 1",
+    "postcode": "4228",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.2258077,
+    "lon": 14.1687555,
+    "geocoding": {
+      "source_id": "GURS:100400000151292392",
+      "street": "Na Kresu",
+      "number": "1",
+      "city": "Železniki",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 125,
+    "city": "Žiri",
+    "address": "Trg svobode 1",
+    "postcode": "4226",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.047611,
+    "lon": 14.1099638,
+    "geocoding": {
+      "source_id": "GURS:100400000151399866",
+      "street": "Trg svobode",
+      "number": "1",
+      "city": "Žiri",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  },
+  {
+    "id": 126,
+    "city": "Žirovnica",
+    "address": "Žirovnica 4",
+    "postcode": "4274",
+    "description": "Ob poštni poslovalnici",
+    "lat": 46.0195303,
+    "lon": 14.0682979,
+    "geocoding": {
+      "source_id": "GURS:100400000118139090",
+      "street": "Žirovnica",
+      "number": "4",
+      "city": "Žirovnica",
+      "note": "Exact street, house number and settlement in the local geocoding index."
+    }
+  }
+]

@@ -1,0 +1,1 @@
+PASS: APK contains all 252 readable compressed road files and 126 locations
