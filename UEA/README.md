@@ -6,7 +6,7 @@ Avtor projekta je Tomi Cigula. Projekt izvaja samostojno pod imenom skupine Delt
 
 V Android Studiu odprite mapo `PJ`, uporabite JDK 17 in Android SDK 36 ter zaženite modul `app`. Obstoječa prijava in strežnik ostaneta del aplikacije. Po prijavi izberite peti zavihek **Poti**.
 
-Privzeto je označenih vseh 126 naslovov. Z iskalnikom lahko poiščete kraj ali naslov. Izberite vsaj dve lokaciji, cilj optimizacije in parametre ter pritisnite **Izračunaj pot**. Prva izbrana lokacija po vrstnem redu seznama je začetek. Pot se vrne na začetek in vsako izbrano lokacijo obišče enkrat. Več paketnikov na istem naslovu predstavlja en postanek.
+Privzeto je označenih vseh 126 naslovov. Najkrajšo ali najhitrejšo pot izberete neposredno nad seznamom lokacij. Gumb **Napredne nastavitve** odpre iskanje po kraju ali naslovu in parametre algoritma; z istim gumbom razdelek zaprete. Izberite vsaj dve lokaciji in pritisnite **Izračunaj pot**. Prva izbrana lokacija po vrstnem redu seznama je začetek. Pot se vrne na začetek in vsako izbrano lokacijo obišče enkrat. Več paketnikov na istem naslovu predstavlja en postanek.
 
 Iskanje poteka na telefonu in ga lahko prekinete. Sivi predogled prikazuje trenutni vrstni red. Modra končna pot sledi cestam. Izpisana sta dolžina in ocenjeni čas vožnje iste poti. Čas ne vključuje postankov ali sprotnih prometnih razmer. Iskanje in cestna geometrija sta na voljo brez omrežja, zemljevid v ozadju uporablja spletne ploščice OpenStreetMap.
 

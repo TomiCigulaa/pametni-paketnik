@@ -30,6 +30,7 @@ class RoutesViewModel(app: Application) : AndroidViewModel(app) {
     var budget = "126000"
     var time = false
     var query = ""
+    var advancedExpanded = false
     private val stop = AtomicBoolean(false)
 
     init {

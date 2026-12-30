@@ -82,19 +82,60 @@ class RoutesFragment : Fragment() {
                 setPadding(0, 8, 0, 8)
                 column.addView(this)
             }
-        label("Načrtovanje poti · DeltaForce").textSize = 22f
-        count = label("")
+        label("Načrtovanje poti").apply {
+            textSize = 24f
+            setTypeface(null, android.graphics.Typeface.BOLD)
+        }
+        label("Izberi paketnike in način iskanja poti.").apply {
+            textSize = 14f
+            setTextColor(Color.DKGRAY)
+        }
         val form = LinearLayout(requireContext()).apply { orientation = LinearLayout.VERTICAL }
         config = form
         column.addView(form)
-        val search =
-            EditText(requireContext()).apply {
-                hint = "Poišči kraj ali naslov"
-                setText(model.query)
-                contentDescription = hint
+        form.addView(TextView(requireContext()).apply {
+            text = "Cilj poti"
+            textSize = 18f
+            setTypeface(null, android.graphics.Typeface.BOLD)
+            setPadding(0, 20, 0, 6)
+        })
+        val target = RadioGroup(requireContext()).apply {
+            orientation = RadioGroup.HORIZONTAL
+            setPadding(12, 4, 12, 4)
+            background = android.graphics.drawable.GradientDrawable().apply {
+                setColor(Color.rgb(239, 246, 255))
+                cornerRadius = 16 * resources.displayMetrics.density
             }
-        form.addView(search)
-        val actions = LinearLayout(requireContext())
+        }
+        val shortest = RadioButton(requireContext()).apply {
+            id = View.generateViewId()
+            text = "Najkrajša pot"
+            textSize = 16f
+            setPadding(4, 8, 4, 8)
+        }
+        val fastest = RadioButton(requireContext()).apply {
+            id = View.generateViewId()
+            text = "Najhitrejša pot"
+            textSize = 16f
+            setPadding(4, 8, 4, 8)
+        }
+        target.addView(shortest, RadioGroup.LayoutParams(0, -2, 1f))
+        target.addView(fastest, RadioGroup.LayoutParams(0, -2, 1f))
+        target.check(if (model.time) fastest.id else shortest.id)
+        target.setOnCheckedChangeListener { _, checkedId -> model.time = checkedId == fastest.id }
+        form.addView(target)
+        form.addView(TextView(requireContext()).apply {
+            text = "Izberi kraj ali naslov"
+            textSize = 18f
+            setTypeface(null, android.graphics.Typeface.BOLD)
+            setPadding(0, 20, 0, 4)
+        })
+        count = TextView(requireContext()).apply {
+            setTextColor(Color.DKGRAY)
+            setPadding(0, 0, 0, 4)
+        }
+        form.addView(count)
+        val actions = LinearLayout(requireContext()).apply { orientation = LinearLayout.HORIZONTAL }
         form.addView(actions)
         fun action(title: String, fn: () -> Unit) {
             actions.addView(
@@ -114,56 +155,66 @@ class RoutesFragment : Fragment() {
             refresh()
         }
         adapter = StopsAdapter()
-        val list =
-            RecyclerView(requireContext()).apply {
-                layoutManager = LinearLayoutManager(context)
-                adapter = this@RoutesFragment.adapter
-                isNestedScrollingEnabled = false
+        val list = RecyclerView(requireContext()).apply {
+            layoutManager = LinearLayoutManager(context)
+            adapter = this@RoutesFragment.adapter
+            isNestedScrollingEnabled = false
+        }
+        form.addView(list, LinearLayout.LayoutParams(-1, (240 * resources.displayMetrics.density).toInt()))
+        val advancedButton = Button(requireContext()).apply {
+            text = if (model.advancedExpanded) "Skrij napredne nastavitve ▲" else "Napredne nastavitve ▼"
+            contentDescription = "Napredne nastavitve"
+        }
+        form.addView(advancedButton)
+        val advanced = LinearLayout(requireContext()).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(16, 8, 16, 12)
+            background = android.graphics.drawable.GradientDrawable().apply {
+                setColor(Color.rgb(245, 247, 250))
+                cornerRadius = 16 * resources.displayMetrics.density
             }
-        form.addView(
-            list,
-            LinearLayout.LayoutParams(-1, (240 * resources.displayMetrics.density).toInt()),
-        )
+            visibility = if (model.advancedExpanded) View.VISIBLE else View.GONE
+        }
+        form.addView(advanced)
+        advanced.addView(TextView(requireContext()).apply {
+            text = "Iskanje po seznamu"
+            textSize = 16f
+            setTypeface(null, android.graphics.Typeface.BOLD)
+        })
+        val search = EditText(requireContext()).apply {
+            hint = "Poišči kraj ali naslov"
+            setSingleLine(true)
+            setText(model.query)
+            contentDescription = hint
+        }
+        advanced.addView(search)
+        advancedButton.setOnClickListener {
+            model.advancedExpanded = !model.advancedExpanded
+            advanced.visibility = if (model.advancedExpanded) View.VISIBLE else View.GONE
+            advancedButton.text = if (model.advancedExpanded) "Skrij napredne nastavitve ▲" else "Napredne nastavitve ▼"
+            if (!model.advancedExpanded) {
+                model.query = ""
+                search.setText("")
+            }
+        }
         search.doAfterTextChanged {
             model.query = it.toString()
             refresh()
         }
-        val target =
-            Spinner(requireContext()).apply {
-                adapter =
-                    ArrayAdapter(
-                        requireContext(),
-                        android.R.layout.simple_spinner_dropdown_item,
-                        listOf("Najkrajša pot (km)", "Najhitrejša pot (čas)"),
-                    )
-                setSelection(if (model.time) 1 else 0)
-            }
-        target.onItemSelectedListener =
-            object : AdapterView.OnItemSelectedListener {
-                override fun onNothingSelected(parent: AdapterView<*>?) {}
-
-                override fun onItemSelected(
-                    parent: AdapterView<*>?,
-                    view: View?,
-                    position: Int,
-                    id: Long,
-                ) {
-                    model.time = position == 1
-                }
-            }
-        form.addView(target)
         fun field(title: String, value: String, decimal: Boolean, set: (String) -> Unit) {
-            form.addView(TextView(requireContext()).apply { text = title })
-            form.addView(
-                EditText(requireContext()).apply {
-                    contentDescription = title
-                    inputType =
-                        InputType.TYPE_CLASS_NUMBER or
-                            (if (decimal) InputType.TYPE_NUMBER_FLAG_DECIMAL else 0)
-                    setText(value)
-                    doAfterTextChanged { set(it.toString()) }
-                }
-            )
+            advanced.addView(TextView(requireContext()).apply {
+                text = title
+                textSize = 14f
+                setPadding(0, 12, 0, 0)
+            })
+            advanced.addView(EditText(requireContext()).apply {
+                contentDescription = title
+                setSingleLine(true)
+                inputType = InputType.TYPE_CLASS_NUMBER or
+                    (if (decimal) InputType.TYPE_NUMBER_FLAG_DECIMAL else 0)
+                setText(value)
+                doAfterTextChanged { set(it.toString()) }
+            })
         }
         field("Velikost populacije", model.population, false) { model.population = it }
         field("Verjetnost križanja (0–1)", model.crossover, true) { model.crossover = it }
