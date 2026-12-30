@@ -283,8 +283,8 @@ class RoutesFragment : Fragment() {
                     ready.setStyle(Style.Builder().fromJson(style)) { draw(latest) }
                     // Slovenia with a comfortable border for panning near the national boundary.
                     val region = LatLngBounds.Builder()
-                        .include(LatLng(45.25, 13.2))
-                        .include(LatLng(47.05, 16.8))
+                        .include(LatLng(45.335, 13.29))
+                        .include(LatLng(46.965, 16.7))
                         .build()
                     ready.setLatLngBoundsForCameraTarget(region)
                     mv.doOnLayout {
